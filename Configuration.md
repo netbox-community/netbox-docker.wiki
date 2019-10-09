@@ -1,5 +1,3 @@
-# Configuration
-
 You can configure the app using environment variables.
 These are defined in `netbox.env`.
 Read [Environment Variables in Compose][compose-env] to understand about the various possibilities to overwrite these variables.
