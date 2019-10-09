@@ -32,8 +32,8 @@ If a secret is defined by an environment variable and in the respective file at 
 
 ## Community-maintained Deployments
 
-* [bootc/netbox][netbox-helm]
-* [CENGN/netbox-kubernetes][netbox-kubernetes]
+* Helm Chart: [bootc/netbox][netbox-helm]
+* Plain Kubernetes objects: [CENGN/netbox-kubernetes][netbox-kubernetes]
 
 [netbox-kubernetes]: https://github.com/CENGN/netbox-kubernetes
 [netbox-helm]: https://github.com/bootc/netbox-chart
