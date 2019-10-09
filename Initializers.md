@@ -1,4 +1,4 @@
-Initializers are built-in [startup scripts](Custom-Startup-Scripts) for defining Netbox custom fields, groups, users and many other resources.
+Initializers are built-in [startup scripts](Startup-Scripts) for defining Netbox custom fields, groups, users and many other resources.
 All you need to do is to mount you own `initializers` folder ([see `docker-compose.yml`][netbox-docker-compose]).
 Look at the [`initializers` folder][netbox-docker-initializers] to learn how the files must look like.
 
@@ -21,6 +21,8 @@ text_field:
   - tenancy.models.Tenant
   - virtualization.models.VirtualMachine
 ```
+
+See [startup scripts](Startup-Scripts) for how to build a Docker image baked with your own initializer files.
 
 [netbox-docker-initializers]: https://github.com/netbox-community/netbox-docker/tree/master/initializers
 [netbox-docker-compose]: https://github.com/netbox-community/netbox-docker/blob/master/docker-compose.yml
