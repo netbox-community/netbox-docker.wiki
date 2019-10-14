@@ -1,7 +1,6 @@
-**THIS TEXT IS CURRENTLY A DRAFT** and applies to the MRs [#159][159] and [#164][164]
+**THIS TEXT IS CURRENTLY A DRAFT** and applies to the MR [#159][159]
 
 [159]: https://github.com/netbox-community/netbox-docker/pull/159
-[164]: https://github.com/netbox-community/netbox-docker/pull/164
 
 This document describes two different intentions:
 
