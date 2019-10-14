@@ -12,3 +12,4 @@ These are currently the most relevant topics in this wiki:
   * [LDAP](LDAP): How to use the LDAP variant.
   * [NAPALM Configuration](NAPALM-Configuration): How to use the NAPALM feature of Netbox with the Docker image.
   * [Startup Scripts](Startup-Scripts): How to write custom scripts that run on startup of the Docker image.
+  * [Build Image](Build): Build custom images and extend the existing images.
