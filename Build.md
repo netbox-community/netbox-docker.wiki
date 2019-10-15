@@ -1,7 +1,3 @@
-**THIS TEXT IS CURRENTLY A DRAFT** and applies to the MR [#159][159]
-
-[159]: https://github.com/netbox-community/netbox-docker/pull/159
-
 This document describes two different intentions:
 
 - *Enhance the image*: Adjust the existing Docker image to your organization's needs.
