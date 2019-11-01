@@ -13,3 +13,10 @@
 4. Tag that commit: `git tag "$(cat VERSION)"`
 5. Push the features and the tag: `git push --tags origin && git push origin`
 6. Eventually unstash your previous work: `git stash pop`
+
+Now go to Github and [draft a new release][draft]. Copy the text from [the most recent previous release][latest] and adjust it according to the new release.
+
+Eventually announce the release on our Slack channel.
+
+[draft]: https://github.com/netbox-community/netbox-docker/releases/new
+[latest]: https://github.com/netbox-community/netbox-docker/releases/latest
