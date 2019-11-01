@@ -13,3 +13,5 @@ These are currently the most relevant topics in this wiki:
   * [NAPALM Configuration](NAPALM-Configuration): How to use the NAPALM feature of Netbox with the Docker image.
   * [Startup Scripts](Startup-Scripts): How to write custom scripts that run on startup of the Docker image.
   * [Build Image](Build): Build custom images and extend the existing images.
+* Contributor and Maintainer Guides:
+  * [Release](Release): Describes how to cut a release.
