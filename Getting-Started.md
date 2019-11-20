@@ -15,7 +15,7 @@ Netbox Docker should technically also work on _Docker for Windows_ (with Linux b
 [dependencies]: https://github.com/netbox-community/netbox-docker#dependencies
 [git]: https://git-scm.com/downloads
 
-## Quick-Start
+## First Time Setup
 
 The first step is to clone [the `netbox-docker` repository][netbox-docker] to your computer.
 For that, open a terminal (e.g. _Terminal_ on _macOS_  or _xterm_ on _Linux_).
