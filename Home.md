@@ -3,6 +3,7 @@ Welcome to the netbox-docker wiki!
 These are currently the most relevant topics in this wiki:
 
 * Basics:
+  * [Getting Started](Getting Started): How to get started with Netbox Docker for a local installation.
   * [Configuration](Configuration): General information about how to configure the Docker image. **Read for production use!**
   * [Troubleshooting](Troubleshooting): Useful commands when something goes wrong, also covers basic backup techniques and upgrading.
   * [Initializers](Initializers): Initialize Netbox with information (aka Seeds), useful when developing for/with Netbox.
