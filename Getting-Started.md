@@ -9,8 +9,8 @@ It is required that you have a recent installation of _Docker Community Edition_
 
 You also need to have [`Git` installed][git].
 
-And finally you should be working on a BSD or Linux kernel.
-Netbox Docker should basically also work on _Docker for Windows_ (with Linux backend) or _Windows Subsystem for Linux (WSL)_, but this guide does not cover this (yet).
+And finally you should be working on a Linux or macOS computer.
+Netbox Docker should technically also work on _Docker for Windows_ (with Linux backend) or on the _Windows Subsystem for Linux (WSL)_, but this guide does not cover this (yet).
 
 [dependencies]: https://github.com/netbox-community/netbox-docker#dependencies
 [git]: https://git-scm.com/downloads
