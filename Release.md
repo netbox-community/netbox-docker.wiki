@@ -17,7 +17,7 @@
 
 Now another maintainer has to approve the PR.
 
-[new-pr]: https://github.com/netbox-community/netbox-docker/pull/new/master..develop
+[new-pr]: https://github.com/netbox-community/netbox-docker/pull/new/develop
 
 ## Make the release
 
