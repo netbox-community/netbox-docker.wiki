@@ -13,9 +13,11 @@
    6. Clean up your local branches: `git branch -d feature-name`
 2. Put the new version into the `VERSION` file: `echo "0.20.0" > VERSION`
 3. Make a commit with the version file change: `git commit -m "Preparation for $(cat VERSION)" VERSION`
-4. Push the branch and make a PR on Github from `develop` to `release`
+4. Push the branch and make a PR on Github from `develop` to `release`: [.../pull/new/master..develop][new-pr]
 
 Now another maintainer has to approve the PR.
+
+[new-pr]: https://github.com/netbox-community/netbox-docker/pull/new/master..develop
 
 ## Make the release
 
