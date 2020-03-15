@@ -18,6 +18,8 @@ We should try to provide all the tools for secure operations of this Docker Imag
 But our main goal is first and foremost a _Plug And Play_ experience.
 Therefore not every security feature can be enabled out-of-the-box.
 
+Where it is not possible to enable security out-of-the-box, we try to describe and advocate these features in the wiki.
+
 ## Extensibility
 
 We try to keep extensibility in mind. It should be possible to add additional behavior to the project.
