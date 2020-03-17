@@ -61,7 +61,7 @@ services:
 
 We recommend that you deploy TLS.
 There are several possibilities to do that.
-Because the every setup is different and because TLS always required a domain there is no built-in solution.
+Because every setup is different and because TLS always requires a domain there is no built-in solution.
 Our recommendations:
 
 - Deploy a HTTP server on your host system and reverse-proxy to the Netbox Nginx container.
