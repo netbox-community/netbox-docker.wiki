@@ -72,9 +72,9 @@ Our recommendations:
   services:
     nginx:
       ports:
-        - 8080:8080 # binds nginx to `localhost:8080` on the host server
+        - 8000:8080
   ```
-  The target address for the reverse-proxy would in that case be `localhost:8080`.
+  The target address for the reverse-proxy would in that case be `localhost:8000`.
 - Deploy an HTTP server through Docker.
   You can extend the base setup via the `docker-compose.override.yml` file.
   The target server for the reverse proxy would be `nginx:8080`.
