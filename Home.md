@@ -21,6 +21,6 @@ These are currently the most relevant topics in this wiki:
   * [Build Image](Build): Build custom images and extend the existing images.
 
 ## Contributor and Maintainer Guides:
-  * [Project Principles](Project Principles): Describes the principles this project is trying to apply.
+  * [Project Principles](Project-Principles): Describes the principles this project is trying to apply.
   * [Release](Release): Describes how to cut a release.
   * [Branching Model](Branching-Model): Explains the branches in this repo.
