@@ -21,9 +21,9 @@ If a secret is defined by an environment variable and in the respective file at 
 * `REDIS_CACHE_PASSWORD`: `/run/secrets/redis_cache_password`
 * `AUTH_LDAP_BIND_PASSWORD`: `/run/secrets/auth_ldap_bind_password`
 
-[docker-config]: https://github.com/netbox-community/netbox-docker/blob/master/configuration/configuration.py
+[docker-config]: https://github.com/netbox-community/netbox-docker/blob/release/configuration/configuration.py
 [default-config]: https://github.com/netbox-community/netbox/blob/develop/netbox/netbox/configuration.example.py
-[entrypoint]: https://github.com/netbox-community/netbox-docker/blob/master/docker/docker-entrypoint.sh
+[entrypoint]: https://github.com/netbox-community/netbox-docker/blob/release/docker/docker-entrypoint.sh
 [swarm-config]: https://docs.docker.com/engine/swarm/configs/
 [swarm-secrets]: https://docs.docker.com/engine/swarm/secrets/
 [openshift-config]: https://docs.openshift.org/latest/dev_guide/configmaps.html
