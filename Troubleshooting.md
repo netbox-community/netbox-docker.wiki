@@ -136,7 +136,9 @@ This usually happens when the `ALLOWED_HOSTS` variable is not set correctly.
 
 ⚠️ Make sure to take a database backup first.
 
-💡 Read the release notes. They include important update information.
+💡 Read [the release notes][release-notes]. They include important update information.
+
+[release-notes]: https://github.com/netbox-community/netbox-docker/releases
 
 Update your local installation:
 
