@@ -144,7 +144,7 @@ Update your local installation:
 
 ```bash
 # Update the configuration files
-git pull origin/release
+git pull origin release
 
 # Fetch the newest containers
 docker-compose rm -fs netbox netbox-worker
