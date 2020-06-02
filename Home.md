@@ -13,6 +13,7 @@ These are currently the most relevant topics in this wiki:
   * [Deployment](Deployment): What to consider when using Netbox Docker **in production**, e.g. when deploying to Kubernetes.
   * [LDAP](LDAP): How to use the LDAP variant.
   * [NAPALM Configuration](NAPALM-Configuration): How to use the NAPALM feature of Netbox with the Docker image.
+  * [TLS](TLS): How to configure TLS for Netbox
 
 ## Customizing
   * [Initializers](Initializers): Initialize Netbox with information (aka Seeds), useful when developing for/with Netbox.
