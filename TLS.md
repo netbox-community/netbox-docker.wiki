@@ -4,7 +4,7 @@ There are many ways to do this.
 ## TLS for localhost
 
 This guide is intended for people developing with or on Netbox or Netbox-Docker on their computer.
-It allows to access Netbox-Docker through TLS on https://localhost:8443, https://127.0.0.1:8443 and https://[::1]:8443.
+It allows to access Netbox-Docker through TLS on https://localhost:8443, https://127.0.0.1:8443 and [https://\[::1\]:8443](https://\[::1\]:8443).
 
 First install [`mkcert`](https://github.com/FiloSottile/mkcert#installation) on your computer.
 It creates and installs a local CA-Certificate, which is used to create other certificates.
