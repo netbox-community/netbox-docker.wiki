@@ -13,7 +13,7 @@ This document describes two different intentions:
 - Custom Nginx Configuration: Either build your own _nginx_-based Docker image or [enhance the _netbox-docker_ image](#enhance-the-image)
 - Netbox Plugin: [Enhance the image](#enhance-the-image)
 - Develop Netbox: [Build the Image from Scratch](#build-the-image-from-scratch)
-- Example using Netbox Plugins: [Using Netbox Plugins](https://github.com/netbox-community/netbox-docker/wiki/Creating-your-own-image-%7C-Using-Netbox-Plugins.)
+- Example using Netbox Plugins: [Using Netbox Plugins](https://github.com/netbox-community/netbox-docker/wiki/Using-Netbox-Plugins)
 
 ## Enhance the Image
 
