@@ -20,7 +20,7 @@ These are currently the most relevant topics in this wiki:
   * [Startup Scripts](Startup-Scripts): How to write custom scripts that run on startup of the Docker image.
   * [Custom Reports](Custom-Reports): Add custom python reports to the Docker image.
   * [Build Image](Build): Build custom images and extend the existing images.
-  * [Netbox Plugins](Using-Netbox-Plugins): How to use Netbox Docker with Netbox Plugins
+  * [Netbox Plugins](Using-Netbox-Plugins): How to use Netbox Plugins with Netbox Docker
 
 ## Contributor and Maintainer Guides:
   * [Project Principles](Project-Principles): Describes the principles this project is trying to apply.
