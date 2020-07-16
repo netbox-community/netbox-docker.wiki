@@ -13,7 +13,7 @@ Among others you can use *docker-compose.override.yml* to inject necessary varia
 ### Example override file for Active Directory
 
 ```yml
-version: '3.4'
+version: "3.4"
 services:
   netbox:
     image: netboxcommunity/netbox:${VERSION-latest-ldap}
