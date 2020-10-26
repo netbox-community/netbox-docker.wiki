@@ -38,6 +38,11 @@ Now go to Github and [draft a new release][draft]. Copy the text from [the most 
 
 Eventually announce the release [on our Slack channel].
 
+## Cleanup
+
+Close the related [Github milestone] and all issues that have been fixed by this version.
+
+[milestone]: https://github.com/netbox-community/netbox-docker/milestones
 [releases]: https://github.com/netbox-community/netbox-docker/releases
 [draft]: https://github.com/netbox-community/netbox-docker/releases/new
 [latest]: https://github.com/netbox-community/netbox-docker/releases/latest
