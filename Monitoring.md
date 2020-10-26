@@ -1,4 +1,4 @@
-**IMPORTANT: These features require Netbox Docker v0.25.0 or later, which is – at the time of writing – not yet released.**
+**IMPORTANT: These features require Netbox Docker v0.26.0 or later, which is – at the time of writing – not yet released.**
 
 ## Setup
 
