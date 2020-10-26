@@ -36,8 +36,9 @@ After the PR is merged, tag that commit:
 
 Now go to Github and [draft a new release][draft]. Copy the text from [the most recent previous release][latest] and adjust it according to the new release.
 
-Eventually announce the release on our Slack channel.
+Eventually announce the release [on our Slack channel].
 
 [releases]: https://github.com/netbox-community/netbox-docker/releases
 [draft]: https://github.com/netbox-community/netbox-docker/releases/new
 [latest]: https://github.com/netbox-community/netbox-docker/releases/latest
+[slack]: https://networktocode.slack.com/archives/CD23LP8BC
