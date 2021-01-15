@@ -51,3 +51,4 @@ services:
     ports:
       - 8443:443 # bind the container's port 443 to the host's port 8443 -> https://[::1]:8443
 ```
+> NOTE: From **version 0.28.0** and above the `nginx` service is no longer in use. The traffic must be forwarded to the netbox service directly.
