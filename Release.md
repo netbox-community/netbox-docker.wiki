@@ -36,11 +36,11 @@ After the PR is merged, tag that commit:
 
 Now go to Github and [draft a new release][draft]. Copy the text from [the most recent previous release][latest] and adjust it according to the new release.
 
-Eventually announce the release [on our Slack channel].
+Eventually announce the release [on our Slack channel][slack].
 
 ## Cleanup
 
-Close the related [Github milestone] and all issues that have been fixed by this version.
+Close the related [Github milestone][milestone] and all issues that have been fixed by this version.
 
 [milestone]: https://github.com/netbox-community/netbox-docker/milestones
 [releases]: https://github.com/netbox-community/netbox-docker/releases
