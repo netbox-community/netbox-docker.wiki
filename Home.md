@@ -1,4 +1,4 @@
-Welcome to the _NetBox Docker_ wiki!
+Welcome to the NetBox Docker wiki!
 
 **This wiki is a community project. Everyone is invited to share her/his knowledge and edit the pages freely.**
 
