@@ -1,7 +1,7 @@
-# Updating
+# How To Update NetBox Docker
 
 First of all, before you update, always read [the release notes of the NetBox Docker project](https://github.com/netbox-community/netbox-docker/releases).
-If a new version of NetBox is rolled our, be sure to also [check the release notes of NetBox itself](https://github.com/netbox-community/netbox/releases).
+If a new version of NetBox is rolled out, be sure to also [check the release notes of NetBox itself](https://github.com/netbox-community/netbox/releases).
 
 When you followed [our Getting Started instructions](Getting-Started) instruction to get NetBox Docker running, then you should be able to follow this guide just fine.
 Otherwise you will have to figure out the analogous steps yourself.
