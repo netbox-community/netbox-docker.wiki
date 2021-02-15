@@ -6,9 +6,9 @@ If a new version of NetBox is rolled out, be sure to also [check the release not
 When you followed [our Getting Started instructions](Getting-Started) instruction to get NetBox Docker running, then you should be able to follow this guide just fine.
 Otherwise you will have to figure out the analogous steps yourself.
 
-**IMPORTANT: Please make a backup of your data before updating!** [Our Troubleshooting page](Troubleshooting) has some information regarding this.
-
 ## Update steps
+
+**IMPORTANT: Please make a backup of your data before updating!** [Our Troubleshooting page](Troubleshooting) has some information regarding this.
 
 First, open a terminal and `cd` to your project folder.
 This is the folder where the `docker-compose.yml` file is.
