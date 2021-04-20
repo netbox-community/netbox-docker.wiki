@@ -23,9 +23,9 @@ netbox.example.org, netbox.prod.example.org {   # This line should match the ALL
     reverse_proxy netbox:8080
     encode gzip zstd
     
-    tls /root/certs/cert.crt /root/certs/key.key
+    tls /etc/ssl/private/cert.crt /etc/ssl/private/key.key
     # or:
-    # tls /root/certs/cert.pem
+    # tls /etc/ssl/private/cert.pem
 
     log {
       level error
@@ -44,8 +44,8 @@ services:
     depends_on:
       - netbox
     volumes:
-      - ./cert.crt:/root/certs/cert.crt:ro,z
-      - ./key.key:/root/certs/key.key:ro,z
+      - ./cert.crt:/etc/ssl/private/cert.crt:ro,z
+      - ./key.key:/etc/ssl/private/key.key:ro,z
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
     ports:
       - 80:80   # Allows for http redirection
@@ -104,7 +104,7 @@ Use these two certificates with the setup proposed above:
     reverse_proxy netbox:8080
     encode gzip zstd
     
-    tls /root/certs/cert.crt /root/certs/key.key
+    tls /etc/ssl/private/cert.crt /etc/ssl/private/key.key
 
     log {
       level error
@@ -120,13 +120,15 @@ services:
     depends_on:
       - netbox
     volumes:
-      - ./localhost+2.pem:/root/certs/cert.crt:ro,z
-      - ./localhost+2-key.pem:/root/certs/key.key:ro,z
+      - ./localhost+2.pem:/etc/ssl/private/cert.crt:ro,z
+      - ./localhost+2-key.pem:/etc/ssl/private/key.key:ro,z
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
     ports:
       - 80:80 # Allows for http redirection
       - 443:443
 ```
+
+Run `docker-compose up` and then you're able to access NetBox at https://localhost.
 
 ## About _hitch_
 
