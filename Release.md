@@ -19,7 +19,11 @@ Now another maintainer has to approve the PR.
 
 [new-pr]: https://github.com/netbox-community/netbox-docker/compare/release...develop?expand=1
 
-## Make the release
+## Make the release (mostly automatically)
+
+Run `./release.sh` in the `develop` branch.
+
+## Make the release (completely manually)
 
 After the PR is merged, tag that commit:
 
