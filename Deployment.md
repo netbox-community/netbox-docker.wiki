@@ -1,4 +1,4 @@
-**Important: Also consider [the advice about configuring Netbox for production](configuration#configure-for-production) above!**
+**Important: Also consider [the advice about configuring Netbox for production](configuration#configure-for-production)!**
 
 You may run this image in a cluster such as Docker Swarm, Kubernetes or OpenShift, but this is advanced level.
 
