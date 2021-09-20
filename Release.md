@@ -11,9 +11,10 @@
    4. Switch back to your `develop` branch: `git checkout develop`
    5. Merge the feature into the `develop` branch: `git merge --no-ff feature-name`
    6. Clean up your local branches: `git branch -d feature-name`
-2. Put the new version into the `VERSION` file: `echo "0.20.0" > VERSION`
-3. Make a commit with the version file change: `git commit -m "Preparation for $(cat VERSION)" VERSION`
-4. Push the branch [and make a new PR on Github from `develop` to `release`][new-pr]
+1. Put the new version into the `VERSION` file: `echo "0.20.0" > VERSION`
+1. Put the new version into the `docker-compose.yml` file: Replace `:${VERSION-v3.0-1.4.1}` with the latest version combination.
+1. Make a commit with the version file change: `git commit -m "Preparation for $(cat VERSION)" VERSION`
+1. Push the branch [and make a new PR on Github from `develop` to `release`][new-pr]
 
 Now another maintainer has to approve the PR.
 
