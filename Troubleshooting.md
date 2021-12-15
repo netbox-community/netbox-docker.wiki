@@ -69,7 +69,7 @@ Restore that database:
 
 ```bash
 # Stop all NetBox instances that access the db
-docker-compose stop netbox netbox-worker
+docker-compose stop netbox netbox-worker netbox-housekeeping
 
 # Restore the DB dump
 gunzip -c db_dump.sql.gz | docker-compose exec -T postgres sh -c 'psql -U $POSTGRES_USER $POSTGRES_DB'
