@@ -16,11 +16,11 @@ To run a specific version, adjust your `docker-compose.override.yml` file to inc
 version: '3.4'
 services:
   netbox:
-    image: netboxcommunity/netbox:1.0.1
+    image: netboxcommunity/netbox:v3.1.3
   netbox-worker:
-    image: netboxcommunity/netbox:1.0.1
+    image: netboxcommunity/netbox:v3.1.3
   netbox-housekeeping:
-    image: netboxcommunity/netbox:1.0.1
+    image: netboxcommunity/netbox:v3.1.3
 ```
 
 Note thtat you need to also override the `netbox-worker` and `netbox-housekeeping` service definitions to match.
