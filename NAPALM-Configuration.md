@@ -9,4 +9,4 @@ To enable this functionality, simply complete the following lines in `netbox.env
 * `NAPALM_TIMEOUT`: A value to use for when an attempt to connect to a device will timeout if no response has been recieved.
 
 [napalm-doc]: http://napalm.readthedocs.io/en/latest/index.html
-[netbox-napalm-doc]: https://netbox.readthedocs.io/en/latest/configuration/optional-settings/#napalm_username
+[netbox-napalm-doc]: https://netbox.readthedocs.io/en/stable/additional-features/napalm/
