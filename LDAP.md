@@ -17,7 +17,7 @@ REMOTE_AUTH_BACKEND = 'netbox.authentication.LDAPBackend'
 
 Among others you can use *docker-compose.override.yml* to inject necessary variables.
 
-Don't forget that the `netbox-worker` service should use the same image. See [this issue](https://github.com/netbox-community/netbox-docker/issues/360).
+Don't forget that the `netbox-worker` and `netbox-housekeeping` services should use the same image. See [this issue](https://github.com/netbox-community/netbox-docker/issues/360).
 
 ### Example override file for Active Directory
 
@@ -37,6 +37,8 @@ services:
       AUTH_LDAP_IS_SUPERUSER_DN: "CN=Domain Admins,CN=Users,DC=domain,dc=com"
       LDAP_IGNORE_CERT_ERRORS: "false"
   netbox-worker:
+    image: *NetboxImage
+  netbox-housekeeping:
     image: *NetboxImage
 ```
 
@@ -65,5 +67,7 @@ services:
       AUTH_LDAP_ATTR_FIRSTNAME: "givenName"
       LDAP_IGNORE_CERT_ERRORS: "false"
   netbox-worker:
+    image: *NetboxImage
+  netbox-housekeeping:
     image: *NetboxImage
 ```
