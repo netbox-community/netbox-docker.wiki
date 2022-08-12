@@ -1,6 +1,6 @@
 Welcome to the NetBox Docker wiki!
 
-**This wiki is a community project. Everyone is invited to share her/his knowledge and edit the pages freely.**
+**This wiki is a community project. Everyone is invited to share their knowledge and enhance/correct the pages.**
 
 These are currently the most relevant topics in this wiki:
 
