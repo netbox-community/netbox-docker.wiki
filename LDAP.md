@@ -7,7 +7,7 @@ Take a note that changing `configuration/ldap_config.py` is strongly discouraged
 
 Among others you can use *docker-compose.override.yml* to inject necessary variables.
 
-> NOTE: Prior to version 2.0 the images with tag `-ldap` have to be used.
+> NOTE: Images with tag `-ldap` are not maintained anymore (They were used for versions < 2.0).
 > Don't forget that the `netbox-worker` and `netbox-housekeeping` services should use the same image. See [this issue](https://github.com/netbox-community/netbox-docker/issues/360).
 
 ### Example override file for Active Directory
