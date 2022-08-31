@@ -204,4 +204,4 @@ If you don't see anything happening after you triggered a webhook, double-check 
 
 ### DBShell in Netbox container doen't work
 
-We don't install `psql` into the Netbox container. Because of this the command `./manage.py dbshell` will not work. To access the database shell directly use the command mentioned under the section [Database Operations](database-operations).
+We don't install `psql` into the Netbox container. Because of this the command `./manage.py dbshell` will not work. To access the database shell directly use the command mentioned under the section [Database Operations](#database-operations).
