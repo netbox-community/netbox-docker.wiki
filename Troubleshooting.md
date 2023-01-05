@@ -16,6 +16,7 @@ See all logs:
 ```bash
 docker-compose logs -f
 ```
+(Press Ctrl+C to return to the shell prompt.)
 
 See just the NetBox logs:
 
