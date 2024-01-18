@@ -15,7 +15,7 @@ These are currently the most relevant topics in this wiki:
 
   * [Deployment](Deployment): What to consider when using NetBox Docker **in production**, e.g. when deploying to Kubernetes.
   * [Using a specific Version](Version): Describes how to run a specific version of NetBox.
-  * [LDAP](LDAP): How to use the LDAP variant.
+  * [LDAP](LDAP): How to use LDAP for authentication.
   * [NAPALM Configuration](NAPALM-Configuration): How to use the NAPALM feature of NetBox with the Docker image.
   * [TLS](TLS): How to configure TLS for NetBox
   * [Monitoring](Monitoring): Learn how to use [Prometheus][prometheus] and [Grafana][grafana] to monitor your NetBox Docker instance.
