@@ -67,7 +67,7 @@ docker compose up
 You will see a lot of output on your screen.
 NetBox will be initializing the database and then start.
 
-The whole application will be available after a few minutes.
+The whole application will be available after a few minutes (check with `docker ps` until the NetBox container status being "healthy").
 Open the URL `http://0.0.0.0:8000/` in a web-browser.
 You should see the NetBox homepage.
 
