@@ -33,7 +33,7 @@ Please change the following settings to keep your setup safe.
 
 #### Generate Secret Key
 
-    docker-compose run netbox python3 /opt/netbox/netbox/generate_secret_key.py
+    docker compose run netbox python3 /opt/netbox/netbox/generate_secret_key.py
 
 ### Operations
 
