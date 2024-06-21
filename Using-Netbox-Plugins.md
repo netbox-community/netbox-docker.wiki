@@ -55,14 +55,8 @@ services:
       dockerfile: Dockerfile-Plugins
   netbox-worker:
     image: netbox:latest-plugins
-    build:
-      context: .
-      dockerfile: Dockerfile-Plugins
   netbox-housekeeping:
     image: netbox:latest-plugins
-    build:
-      context: .
-      dockerfile: Dockerfile-Plugins
 ```
 ## Step 3 - Enable plugins in the configuration
 
