@@ -77,4 +77,4 @@ Learn more on [the dedicated _TLS_ wiki page](https://github.com/netbox-communit
 See also the [Community Contributions wiki page](/netbox-community/netbox/wiki/Community-Contributions) of the NetBox project.
 
 [netbox-kubernetes]: https://github.com/CENGN/netbox-kubernetes
-[netbox-helm]: https://github.com/bootc/netbox-chart
+[netbox-helm]: https://github.com/bootc/netbox-chart 
