@@ -81,7 +81,7 @@ gunzip -c db_dump.sql.gz | docker compose exec -T postgres sh -c 'psql -U $POSTG
 Backup of the _media_ directory, which contains uploaded images.
 
 ```bash
-docker compose exec -T netbox tar c -jf - -C /opt/netbox/netbox/media ./ > media-backup.tar.bz2
+docker compose exec -T netbox tar c -zf - -C /opt/netbox/netbox/media ./ > media-backup.tar.gz
 ```
 
 Restore of the _media_ directory:
@@ -89,7 +89,7 @@ Restore of the _media_ directory:
 > ⚠️ This may overwrite files in the media directory!
 
 ```bash
-docker compose exec -T netbox tar x -jvf - -C /opt/netbox/netbox/media < media-backup.tar.bz2 
+docker compose exec -T netbox tar x -zvf - -C /opt/netbox/netbox/media < media-backup.tar.gz
 ```
 
 ### Netbox Worker Operations
