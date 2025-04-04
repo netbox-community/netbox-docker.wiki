@@ -2,6 +2,7 @@ LDAP configuration is done by [django ldap module](https://django-auth-ldap.read
 
 Take a note that changing `configuration/ldap_config.py` is strongly discouraged. NetBox container reports barely any python errors.
 
+See also [[Custom CA]] on how to configure LDAPS with a custom CA.
 
 ## Override example
 
