@@ -17,7 +17,6 @@ If a secret is defined by an environment variable and in the respective file at 
 * `DB_PASSWORD`: `/run/secrets/db_password`
 * `SECRET_KEY`: `/run/secrets/secret_key`
 * `EMAIL_PASSWORD`: `/run/secrets/email_password`
-* `NAPALM_PASSWORD`: `/run/secrets/napalm_password`
 * `REDIS_PASSWORD`: `/run/secrets/redis_password`
 * `REDIS_CACHE_PASSWORD`: `/run/secrets/redis_cache_password`
 * `AUTH_LDAP_BIND_PASSWORD`: `/run/secrets/auth_ldap_bind_password`
