@@ -64,7 +64,8 @@ docker compose up -d
 You're logging into netbox and get a message saying
 
     New Release Available
-[NetBox v4.3.2](https://github.com/netbox-community/netbox/releases/tag/v4.3.2) is available. Upgrade Instructions
+    [NetBox v4.3.2](https://github.com/netbox-community/netbox/releases/tag/v4.3.2) is available. 
+        Upgrade Instructions
 
 
 You check your running versions in the lower left corner. 
