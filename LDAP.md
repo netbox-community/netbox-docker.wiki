@@ -9,7 +9,7 @@ See also [[Custom CA]] on how to configure LDAPS with a custom CA.
 Among others you can use *docker-compose.override.yml* to inject necessary variables.
 
 > NOTE: Images with tag `-ldap` are not maintained anymore (They were used for versions < 2.0).  
-> Don't forget that the `netbox-worker` and `netbox-housekeeping` services should use the same image. See [this issue](https://github.com/netbox-community/netbox-docker/issues/360).
+> Don't forget that the `netbox-worker` and `netbox-housekeeping` (existend until version 4.3) services should use the same image. See [this issue](https://github.com/netbox-community/netbox-docker/issues/360).
 
 ### Example override file for Active Directory
 
