@@ -16,12 +16,10 @@ services:
     environment:
         REQUESTS_CA_BUNDLE: /etc/ssl/certs/ca-certificates.crt
     volumes:
-    volumes:
       - /path/to/os/cert/file:/etc/ssl/certs/ca-certificates.crt:ro
   netbox-worker:
     environment:
         REQUESTS_CA_BUNDLE: /etc/ssl/certs/ca-certificates.crt
-    volumes:
     volumes:
       - /path/to/os/cert/file:/etc/ssl/certs/ca-certificates.crt:ro
 ```
