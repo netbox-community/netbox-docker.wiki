@@ -14,6 +14,8 @@ services:
     - type: tmpfs
       target: /tmp/metrics
       read_only: false
+      tmpfs:
+        mode: 0o01777
 
   # nginx
   nginx-exporter:
