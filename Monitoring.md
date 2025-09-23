@@ -3,7 +3,6 @@
 Add the following to your `docker-compose.override.yml` (or create that file if you haven't done so):
 
 ```yml
-version: '3.4'
 services:
   # netbox
   netbox:
