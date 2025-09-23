@@ -92,7 +92,7 @@ scrape_configs:
 
 - job_name: netbox
   static_configs:
-  - targets: ['netbox:8001']
+  - targets: ['netbox:8080']
 
 - job_name: postgresql
   static_configs:
