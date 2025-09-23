@@ -59,9 +59,6 @@ services:
   netbox-worker:
     image: netbox:latest-plugins
     pull_policy: never
-  netbox-housekeeping:
-    image: netbox:latest-plugins
-    pull_policy: never
 ```
 ## Step 3 - Enable plugins in the configuration
 
