@@ -9,6 +9,7 @@ If you use the below config to set "METRICS_ENABLED" to 'true' inside of docker-
 
 The prometheus and grafana docker images are set to use the "latest" version. You might want to pin these to specific versions in your own deployment.
 
+---
 
 Add the following to your `docker-compose.override.yml` (or create that file if you haven't done so):
 
