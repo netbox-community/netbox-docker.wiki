@@ -47,8 +47,9 @@ services:
     restart: unless-stopped
   netbox-worker:
     restart: unless-stopped
-  netbox-housekeeping:
-    restart: unless-stopped
+# Uncomment if you use NetBox Docker < 3.4.0
+#  netbox-housekeeping:
+#    restart: unless-stopped
 # Uncomment if you use NetBox Docker < 0.28.0
 #  nginx:
 #    restart: unless-stopped
