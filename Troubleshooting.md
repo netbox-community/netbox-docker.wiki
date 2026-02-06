@@ -209,15 +209,13 @@ We don't install `psql` into the Netbox container. Because of this the command `
 
 ### Netbox Container doesn't start when IPv6 is disabled
 
-You can disable the IPv6 listener in the container by replacing the Nginx Unit configuration. Make a copy of the the `nginx-unit.json` from our repository (from the tag you are using) and remove the IPv6 listener section:
-```json
-    "[::]:8080": {
-      "pass": "routes"
-    }
-```
-NOTE: Also remove the trailing comma
-
-After the section is removed you need to mount the new configuration file into the container. This can be done in a `volumes` section in `docker-compose.override.yml` with the following line:
+You can disable the IPv6 listener in the container by overriding the Granian configuration by adding the environment variable `GRANIAN_EXTRA_ARGS` in your `docker-compose.override.yml` file:
 ```yaml
-- /opt/netbox/configuration/nginx-unit.json:/etc/unit/nginx-unit.json:ro
+services:
+  netbox:
+    [...]
+    environment:
+      [...]
+      GRANIAN_EXTRA_ARGS: "--host=0.0.0.0"
 ```
+
