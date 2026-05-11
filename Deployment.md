@@ -14,6 +14,7 @@ If a secret is defined by an environment variable and in the respective file at 
 
 * `SUPERUSER_PASSWORD`: `/run/secrets/superuser_password`
 * `SUPERUSER_API_TOKEN`: `/run/secrets/superuser_api_token`
+* `SUPERUSER_API_KEY`: `/run/secrets/superuser_api_key`
 * `DB_PASSWORD`: `/run/secrets/db_password`
 * `SECRET_KEY`: `/run/secrets/secret_key`
 * `EMAIL_PASSWORD`: `/run/secrets/email_password`
