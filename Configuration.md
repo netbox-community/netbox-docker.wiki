@@ -23,6 +23,7 @@ Please change the following settings to keep your setup safe.
 
 * `SUPERUSER_PASSWORD`, see also the next section.
 * `SUPERUSER_API_TOKEN`, see also the next section.
+* `SUPERUSER_API_KEY`, see also the next section.
 * `DB_PASSWORD` and `POSTGRES_PASSWORD`
 * `SECRET_KEY`
 * `EMAIL_PASSWORD`, see also the next section.
