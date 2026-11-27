@@ -76,7 +76,7 @@ docker compose down
 # !!!
 # THIS STEP WILL REMOVE ALL DATA IN YOUR DATABASE
 # !!!
-docker volume rm netbox-docker_netbox-postgres-data
+docker volume rm netbox-docker_netbox-postgres
 
 # Update NetBox Docker files and containers
 git checkout release && git pull -p origin release
